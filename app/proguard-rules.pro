@@ -1,0 +1,3 @@
+-keep class dev.voidctx.sentinel.enforcement.ebpf.EbpfBridge { *; }
+-keep class dev.voidctx.sentinel.core.** { *; }
+-dontwarn top.yukonga.miuix.**
